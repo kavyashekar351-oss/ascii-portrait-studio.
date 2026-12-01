@@ -1,0 +1,134 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #100d1c;
+    color: #ffffff;
+    font-family: Arial, sans-serif;
+    min-height: 100vh;
+}
+
+header {
+    text-align: center;
+    padding: 35px 15px;
+    background: linear-gradient(135deg, #24163d, #44245c);
+}
+
+header h1 {
+    font-size: 32px;
+    margin-bottom: 10px;
+    color: #e5c6ff;
+}
+
+header p {
+    color: #c7b9d5;
+}
+
+.container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+    padding: 35px;
+    max-width: 1200px;
+    margin: auto;
+}
+
+.controls {
+    flex: 1;
+    min-width: 260px;
+    background: #1e1930;
+    padding: 25px;
+    border-radius: 15px;
+    border: 1px solid #49365f;
+}
+
+.controls h2,
+.portrait-section h2 {
+    margin-bottom: 25px;
+    color: #dfbdff;
+}
+
+.controls label {
+    display: block;
+    margin: 18px 0 10px;
+    color: #d7c8e8;
+}
+
+.controls input,
+.controls select {
+    width: 100%;
+    padding: 10px;
+    border-radius: 7px;
+    border: 1px solid #59466e;
+    background: #302641;
+    color: white;
+}
+
+.controls input[type="range"] {
+    padding: 0;
+    accent-color: #bd83ff;
+}
+
+button {
+    width: 100%;
+    padding: 12px;
+    margin-top: 18px;
+    border: none;
+    border-radius: 8px;
+    background: #9b65d5;
+    color: white;
+    font-size: 15px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #bd83ff;
+    transform: translateY(-2px);
+}
+
+.portrait-section {
+    flex: 2;
+    min-width: 280px;
+    text-align: center;
+    background: #1e1930;
+    padding: 25px;
+    border-radius: 15px;
+    border: 1px solid #49365f;
+}
+
+#portraitCanvas {
+    width: 100%;
+    max-width: 650px;
+    background: #08070d;
+    border-radius: 10px;
+    display: block;
+    margin: auto;
+    cursor: crosshair;
+    touch-action: none;
+}
+
+.hint {
+    color: #bda9d1;
+    margin-top: 15px;
+    font-size: 14px;
+}
+
+@media (max-width: 650px) {
+    .container {
+        padding: 15px;
+    }
+
+    header h1 {
+        font-size: 25px;
+    }
+
+    .controls,
+    .portrait-section {
+        width: 100%;
+    }
+}
