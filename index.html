@@ -1,0 +1,126 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Interactive ASCII Portrait Studio</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>ASCII Portrait Studio</h1>
+        <p>Turn your photographs into interactive art.</p>
+    </header>
+
+    <main class="container">
+
+        <!-- CUSTOMIZATION PANEL -->
+        <section class="controls">
+
+            <h2>Customize Your Portrait</h2>
+
+            <!-- PHOTO UPLOAD -->
+            <label for="imageUpload">
+                Upload your photograph
+            </label>
+
+            <input
+                type="file"
+                id="imageUpload"
+                accept="image/*"
+            >
+
+            <!-- COLOR THEMES -->
+            <label for="colorMode">
+                Choose a theme
+            </label>
+
+            <select id="colorMode">
+
+                <option value="original">
+                    Original Photo Colors
+                </option>
+
+                <option value="white">
+                    Classic White
+                </option>
+
+                <option value="purple">
+                    Purple Dream
+                </option>
+
+                <option value="gold">
+                    Golden Glow
+                </option>
+
+                <option value="green">
+                    Matrix Green
+                </option>
+
+            </select>
+
+            <!-- CHARACTER DENSITY -->
+            <label for="density">
+                Character Density
+            </label>
+
+            <input
+                type="range"
+                id="density"
+                min="1"
+                max="10"
+                value="5"
+            >
+
+            <!-- MOUSE INTERACTION -->
+            <label for="interaction">
+                Mouse Interaction
+            </label>
+
+            <input
+                type="range"
+                id="interaction"
+                min="10"
+                max="150"
+                value="60"
+            >
+
+            <!-- RESET -->
+            <button id="resetBtn">
+                Reset Effects
+            </button>
+
+            <!-- DOWNLOAD -->
+            <button id="downloadBtn">
+                Download Portrait
+            </button>
+
+        </section>
+
+
+        <!-- PORTRAIT DISPLAY -->
+        <section class="portrait-section">
+
+            <h2>Your Interactive Portrait</h2>
+
+            <canvas id="portraitCanvas"></canvas>
+
+            <p class="hint">
+                Move your mouse or finger over the portrait!
+            </p>
+
+        </section>
+
+    </main>
+
+
+    <!-- JAVASCRIPT -->
+    <script src="script.js"></script>
+
+</body>
+</html>
